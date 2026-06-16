@@ -1,0 +1,294 @@
+# NorthStar Jira Backlog
+
+## EPIC: Project Setup
+
+### Stories
+
+* Setup GitHub repository
+* Configure Git workflow
+* Setup Jira project
+* Create project folder structure
+* Setup React Native project
+* Setup TypeScript
+* Install development tools
+* Configure Android environment
+* Setup VS Code extensions
+* Create project documentation
+
+---
+
+## EPIC: Sprint 1 Planning
+
+### Stories
+
+* Define product vision
+* Write functional requirements
+* Define non-functional requirements
+* Create user stories
+* Create roadmap
+* Design application architecture
+* Design database schema
+* Create wireframes
+* Define MVP scope
+
+---
+
+## EPIC: Habit Tracker
+
+### Stories
+
+* Create habit
+* Edit habit
+* Delete habit
+* Mark habit as complete
+* View habit history
+* Calculate streaks
+* View habit statistics
+* Archive habit
+
+---
+
+## EPIC: Routine Management
+
+### Stories
+
+* Create routine
+* Edit routine
+* Delete routine
+* Add activities to routine
+* Schedule routine reminders
+* Mark routine complete
+* View routine history
+
+---
+
+## EPIC: Todo Management
+
+### Stories
+
+* Create todo
+* Edit todo
+* Delete todo
+* Mark todo complete
+* Set priority
+* Set due date
+* Categorize todos
+* Filter todos
+* Search todos
+
+---
+
+## EPIC: Goal Management
+
+### Stories
+
+* Create goal
+* Edit goal
+* Delete goal
+* Update progress
+* Create milestones
+* Track completion percentage
+* Set deadlines
+* Archive completed goals
+
+---
+
+## EPIC: Journal & Reflection
+
+### Stories
+
+* Create journal entry
+* Edit journal entry
+* Delete journal entry
+* Track mood
+* Add tags to journal
+* Search journal entries
+* View journal calendar
+
+---
+
+## EPIC: Notes & Quick Capture
+
+### Stories
+
+* Create note
+* Edit note
+* Delete note
+* Add tags
+* Search notes
+* Pin notes
+* Archive notes
+
+---
+
+## EPIC: Expense Management
+
+### Stories
+
+* Add expense
+* Edit expense
+* Delete expense
+* Categorize expenses
+* View daily expenses
+* View monthly expenses
+* Set budget
+* Track savings
+* Generate expense summary
+
+---
+
+## EPIC: Dashboard & Analytics
+
+### Stories
+
+* Display daily summary
+* Display habit streaks
+* Display goal progress
+* Display expense summary
+* Display upcoming tasks
+* Display productivity metrics
+
+---
+
+## EPIC: User Preferences & Settings
+
+### Stories
+
+* Configure theme
+* Configure notifications
+* Configure currency
+* Configure start of week
+* Export application data
+* Import application data
+* Reset application data
+
+---
+
+## EPIC: Local Data Management
+
+### Stories
+
+* Setup SQLite
+* Design database schema
+* Implement migrations
+* Create repository layer
+* Implement CRUD operations
+* Add indexing for performance
+
+---
+
+## EPIC: Notifications & Reminders
+
+### Stories
+
+* Setup notification service
+* Create habit reminders
+* Create routine reminders
+* Create goal reminders
+* Configure notification preferences
+
+---
+
+## EPIC: Backend API
+
+### Stories
+
+* Setup Spring Boot project
+* Setup PostgreSQL
+* Design REST APIs
+* Implement habit APIs
+* Implement todo APIs
+* Implement goal APIs
+* Implement expense APIs
+* Implement journal APIs
+* Implement notes APIs
+* Add validation
+* Add exception handling
+
+---
+
+## EPIC: Authentication & Cloud Sync
+
+### Stories
+
+* Implement user signup
+* Implement login
+* Implement JWT authentication
+* Implement refresh tokens
+* Sync habits
+* Sync todos
+* Sync goals
+* Sync expenses
+* Sync journals
+* Sync notes
+* Resolve sync conflicts
+
+---
+
+## EPIC: Dockerization
+
+### Stories
+
+* Create backend Dockerfile
+* Create frontend Dockerfile
+* Create Docker Compose setup
+* Containerize PostgreSQL
+* Configure environment variables
+* Test local deployment
+
+---
+
+## EPIC: CI/CD Pipeline
+
+### Stories
+
+* Install Jenkins
+* Configure GitHub integration
+* Configure webhooks
+* Create build pipeline
+* Run automated tests
+* Build Docker images
+* Push Docker images
+* Deploy application automatically
+
+---
+
+## EPIC: Kubernetes
+
+### Stories
+
+* Setup local Kubernetes cluster
+* Create deployment manifests
+* Create service manifests
+* Configure ConfigMaps
+* Configure Secrets
+* Configure Ingress
+* Deploy application
+* Scale application
+
+---
+
+## EPIC: Cloud Deployment
+
+### Stories
+
+* Setup AWS account
+* Provision infrastructure
+* Deploy PostgreSQL
+* Deploy Kubernetes cluster
+* Configure DNS
+* Configure HTTPS
+* Deploy application to cloud
+
+---
+
+## EPIC: Observability & Monitoring
+
+### Stories
+
+* Setup logging
+* Setup metrics collection
+* Setup dashboards
+* Configure alerts
+* Monitor application health
+* Monitor infrastructure
